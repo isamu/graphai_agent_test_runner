@@ -12,7 +12,7 @@ Test runner for GraphAI agents. Provides a framework for testing agents with YAM
 yarn build      # Compile TypeScript (tsc && tsc-alias)
 yarn lint       # Run ESLint
 yarn format     # Format with Prettier
-yarn test       # Run tests (node:test with ts-node)
+yarn test       # Run tests (node:test with tsx)
 ```
 
 ## Architecture
